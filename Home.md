@@ -1,6 +1,6 @@
 Welcome to the jupyterlab-extension wiki!
 
-#JupyterLab - jupyter/base-notebook version relation
+## JupyterLab - jupyter/base-notebook version relation
 
 | jupyter/base-notebook versio | jupyterlab version |
 | ---------------------------- | ------------------ |
