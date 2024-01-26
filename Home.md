@@ -1,6 +1,9 @@
 Welcome to the jupyterlab-extension wiki!
 
-## JupyterLab - jupyter/base-notebook version relation
+## `JupyterLab` - `jupyter/base-notebook` version relation
+
+`jupyter/scipy-notebook` inherits from `jupyter/minimal-notebook` which inherits from `jupyter/base-notebook` [jupyter docs](jupyter/base-notebook).
+Pulle from [docker hub](https://hub.docker.com/r/jupyter/base-notebook/tags?page=1).
 
 | jupyter/base-notebook versio | jupyterlab version |
 | ---------------------------- | ------------------ |
